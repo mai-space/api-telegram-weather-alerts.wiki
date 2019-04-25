@@ -11,3 +11,4 @@
 | 11.04.2019 | GitHub Einrichtung                    | X        | -             | -         |
 | 25.04.2019 | API Einbindung                        | -        | X             | -         |
 | 25.04.2019 | Erweiterung der Modules               | X        | -             | X         |
+| 25.04.2019 | Zusammenfassung des Buches            | X        | X             | X         |
