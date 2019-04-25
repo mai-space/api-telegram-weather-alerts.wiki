@@ -136,3 +136,12 @@
   * Essential Complexity = Ausgelöst durch ein Problem
   * Incidential Complexity = Ausgelöst durch die Lösung
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
+
+
+##6 Divide and conquer
+#Hierarchical problem decomposition
+*Das Aufteilen größerer Probleme in kleinere, Gefahr von zuhoher Anzahl an Problemen und "überarbeitung"
+**6.1.1 Defining the hierarchy
+
+
+
