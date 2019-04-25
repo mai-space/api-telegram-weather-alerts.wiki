@@ -138,10 +138,14 @@
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
 
 
-##6 Divide and conquer
-#Hierarchical problem decomposition
+# 6 Divide and conquer
+## Hierarchical problem decomposition
 *Das Aufteilen größerer Probleme in kleinere, Gefahr von zuhoher Anzahl an Problemen und "überarbeitung"
-**6.1.1 Defining the hierarchy
+### 6.1.1 Defining the hierarchy
+*Aufteilung der Hierarchy
+   * Am wichtigsten sind die logischen Funktionen welche Implementiert werden sollen
+   * Die mit der niedrigsten Prorität wären die kleinsten Details welche keinen starken Einfluss auf das System haben
+   * 
 
 
 
