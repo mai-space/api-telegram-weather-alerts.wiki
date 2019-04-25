@@ -1,4 +1,4 @@
-# Notizen zu dem Buch:
+# 1 Why Reactive?
 * Responsive = Reaktion auf den User
 * Resilient = Reaktion auf Versagen des Systems und das überkommen und aktiv bleiben dessens
 * Elastic = Flexibel und Funktionstüchtig bei der Menge des Workloads
@@ -53,7 +53,7 @@
   * Nutzer benachrichtigen, dass
     * Später erneut versuchen
     * Oder über die Verzögerung
-* Reactive Manifesto
+# 2 A walk-through of the Reactive Manifesto
 ## Reacting to Users:
 * Nicht nur einzelne Komponenten betrachten sondern auch das Innere dieser
 * Zusätzlich das Ziel haben sie so responsive wie nötig zu halten
