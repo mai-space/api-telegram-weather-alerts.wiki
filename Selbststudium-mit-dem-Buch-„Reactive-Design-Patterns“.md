@@ -238,38 +238,38 @@ Solange keine asynchrone Kommunikation erforderlich ist, ist die asynchrone Übe
 * Parallelisierung von Abfragen durch Location Transparency
 * Und Fallbacks durch zusätzliche Horizontal Scalability
 
-DIVIDE AND CONQUER:
+# DIVIDE AND CONQUER:
 
-HIERARCHICAL PROBLEM DECOMPOSITION
-•	Bei dieser Applikation werden Probleme in kleinere aufgeteilt.
-•	Nicht immer Ideal da die resultierende Anzahl der Probleme überwältigend werden kann.
+## HIERARCHICAL PROBLEM DECOMPOSITION
+*  Bei dieser Applikation werden Probleme in kleinere aufgeteilt.
+* Nicht immer Ideal da die resultierende Anzahl der Probleme überwältigend werden kann.
 
-.1 DEFINING THE HIERARCHY
-Aufteilung der Hierarchy
-•	Am wichtigsten sind die logischen Funktionen welche Implementiert werden
-•	Die mit der niedrigsten Priorität sind die kleinsten „Details“ welche keinen starken Einfluss auf das System haben.
-•	Die Beziehung zwischen einem Modul und dessen Nachfolger ist mehr als nur eine Notwenigkeit
-o	Erlaubt die Bearbeitung eines spezifischen Problems ohne Gefahren
-•	Höherer Rang = wahrscheinlicher für spezifischen Use-Case
-DEPENDENCIES VS DESCENDANT MODULES
-•	„Ownership“ ist ein wichtiger Punkt
-o	Es sollte ein Modul vorhanden sein mehreren Implementierungen
-o	Andere Module welche auf Funktionen des ersten Moduls zugreifen wollen sind Abhängig/ haben Abhängigkeiten
-BUILDING YOUR OWN BIG COMPANY
-•	Metapher
-o	Ohne ordentliche Trennung der Segmente hinsichtlich ihrer Verantwortung und Aufgabe entstehen Konflikte zwischen ihnen
-•	Aufgaben werden von höherem Rang übernommen wenn der untere Ausfällt
-o	Eigene Zuweisung der Zusammenhänge
-ADVANTAGES OF SPECIFICATION AND TESTING
-•	Jede Aufgabe eines Moduls muss eindeutig sein
-•	Tests sind ein Notwendiger Bestandteil 
-o	Von test driven development auf testability driven design wechseln
-o	Dadurch wird besseres Design erzielt 
-o	Divide et regna sollte Module hervorrufen welche einfach zu testen sind
-HORIZONTAL AND VERTICAL SCALABILITY
-•	Vorhandenen Protokolle kommunizieren via message passing
-•	Frei wählbare Größe der Latenz um die Suchanfrage zu optimieren
-o	Wichtig weil eine Instanz pro Nutzer ist nicht wirtschaftlich 
-	Mehrere Nutzer auf einer Leitung, größe der Latenz sollte nach Minimalprinzip gewählt werden 
+## .1 DEFINING THE HIERARCHY
+* Aufteilung der Hierarchy
+* Am wichtigsten sind die logischen Funktionen welche Implementiert werden
+* Die mit der niedrigsten Priorität sind die kleinsten „Details“ welche keinen starken Einfluss auf das System haben.
+* Die Beziehung zwischen einem Modul und dessen Nachfolger ist mehr als nur eine Notwenigkeit
+    *   Erlaubt die Bearbeitung eines spezifischen Problems ohne Gefahren
+* Höherer Rang = wahrscheinlicher für spezifischen Use-Case
+## DEPENDENCIES VS DESCENDANT MODULES
+* „Ownership“ ist ein wichtiger Punkt
+   * Es sollte ein Modul vorhanden sein mehreren Implementierungen
+   *Andere Module welche auf Funktionen des ersten Moduls zugreifen wollen sind Abhängig/ haben Abhängigkeiten
+## BUILDING YOUR OWN BIG COMPANY
+* Metapher
+* Ohne ordentliche Trennung der Segmente hinsichtlich ihrer Verantwortung und Aufgabe entstehen Konflikte zwischen ihnen
+* Aufgaben werden von höherem Rang übernommen wenn der untere Ausfällt
+   * Eigene Zuweisung der Zusammenhänge
+## ADVANTAGES OF SPECIFICATION AND TESTING
+* Jede Aufgabe eines Moduls muss eindeutig sein
+* Tests sind ein Notwendiger Bestandteil 
+   * Von test driven development auf testability driven design wechseln
+   * Dadurch wird besseres Design erzielt 
+   * Divide et regna sollte Module hervorrufen welche einfach zu testen sind
+## HORIZONTAL AND VERTICAL SCALABILITY
+* Vorhandenen Protokolle kommunizieren via message passing
+* Frei wählbare Größe der Latenz um die Suchanfrage zu optimieren
+   * Wichtig weil eine Instanz pro Nutzer ist nicht wirtschaftlich 
+       * Mehrere Nutzer auf einer Leitung, größe der Latenz sollte nach Minimalprinzip gewählt werden 
 
 
