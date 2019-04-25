@@ -137,6 +137,63 @@
   * Incidential Complexity = Ausgelöst durch die Lösung
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
 
+# 4 Message Passing
+## 4.1 MESSAGES
+* Immutability (Unveränderlichkeit) hat oberste Priorität
+* Messages werden in Form von Message Queues versendet, um bearbeitet werden zu können
+  * Anders als bei Shared-Memory Systemen gibt es keinen gemeinsamen Speicher
+* Messages werden versendet:
+  * An andere Computer
+  * An andere Prozesse
+  * Innerhalb des eigenen Prozesses
+
+## 4.2 VERTICAL SCALABILITY
+* Message Passing (Nachrichtenaustausch) entkoppelt Sender und Empfänger
+  * Dadurch muss der Sender nicht wissen, wie der Empfänger mit der Message (Nachricht) umgeht und sie verarbeitet oder ob der Empfänger die Message parallel verarbeiten kann oder nicht -> Muss also keine „Rücksicht nehmen“
+  * So kann beispielsweise die Rechenkapazität des Empfängers unabhängig vom Sender beliebig ausgebaut werden und die Verarbeitung auf mehrere Einheiten verteilt werden, um effizienter zu sein.
+
+## 4.3 EVENT-BASED VS. MESSAGE-BASED
+* Event-Driven
+  * Ein Event ist ein ausgelöstes Signal sobald ein Ereignis eintritt.
+  * In einem event-basierten System gibt es sog. Listener die aufgerufen werden sobald ein Ereignis eintritt auftritt.
+* Message-Driven 
+  * Eine Message (Nachricht) sind Daten, die an einen bestimmten Empfänger gesendet werden
+  * Ein message-basiertes System wartet auf die Ankunft von Nachrichten, um darauf zu reagieren.
+
+## 4.4 SYNCHRONOUS VS. ASYNCHRONOUS
+* Synchrone Kommunikation
+  * Beide Parteien müssen bereits sein, miteinander zu kommunizieren
+    * Sender stellt Anfrage und wartet auf eine Antwort
+* Blockiert den Prozess, bis die Kommunikation abgeschlossen ist
+* Asynchrone Kommunikation
+  * Sender kann senden ohne, dass der Empfänger dafür bereit ist
+    * Sender stellt Anfrage, wartet aber nicht auf eine Antwort
+      * Blockiert den Prozess nicht, wodurch die nächste Aufgabe durchgeführt werden kann
+
+## 4.5 FLOW CONTROL
+Die Flow Control (Flusskontrolle) gibt dem Empfänger von Daten die Möglichkeit, den Sender über eine Überlastsituation (Overflow) zu informieren und darauf zu reagieren, beispielsweise die Übertragungsrate zu verringern oder das Senden einzustellen bis das Problem behoben ist, sodass keine Daten verloren gehen.
+
+## 4.6 DELIVERY GUARANTEES
+* Man muss immer von der Möglichkeit ausgehen, dass Nachrichten verloren gehen können
+  * Auch in synchronen Systemen
+* Prinzipiell gibt es die folgenden Möglichkeiten zum Garantieren von Nachrichtenaustausch
+  * At-Most-Once Delivery
+    * Jeder Request wird ein Mal gesendet, wenn er verloren geht oder der Empfänger dabei scheitert ihn zu verarbeiten gibt es keine Möglichkeit zur Wiederherstellung
+  * At-Least-Once Delivery
+    * Der Versuch, eine Verarbeitung eines Requests zu garantieren
+    * Benötigt eine Bestätigung des Empfängers
+    * Der Sender muss den Request behalten, um ihn erneut zu senden, falls keine Bestätigung des Empfängers eintrifft
+    * Empfänger können einen Request mehrmals erhalten, wenn das Senden der Bestätigung fehlschlägt und der Sender ihn anschließend erneut sendet
+  * Exactly-Once Delivery
+    * Ein Request muss und darf nur genau einmal verarbeitet werden
+    * Der Empfänger muss Informationen darüber haben, welche Requests er bereits bearbeitet hat
+
+## 4.7 EVENTS AS MESSAGES
+…
+
+## 4.8 SYNCHRONOUS MESSAGE PASSING
+Solange keine asynchrone Kommunikation erforderlich ist, ist die asynchrone Übergabe von Nachrichten an entkoppelte Systeme unnötig und führt zu einem größeren Aufwand, als durch eine synchrone Weiterleitung erfolgen würde.
+
 # 5 Location transparency
 * Warum sich darauf beschränken nur Threads zu trennen?
   * Systeme auch trennen
