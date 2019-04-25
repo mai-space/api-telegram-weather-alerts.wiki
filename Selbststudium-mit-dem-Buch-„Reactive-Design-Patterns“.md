@@ -137,7 +137,7 @@
   * Incidential Complexity = Ausgelöst durch die Lösung
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
 
-# Location transparency
+# 5 Location transparency
 * Warum sich darauf beschränken nur Threads zu trennen?
   * Systeme auch trennen
   * Dies eröffnet neue Blickwinkel für Performance der Systeme
