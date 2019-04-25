@@ -137,6 +137,47 @@
   * Incidential Complexity = Ausgelöst durch die Lösung
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
 
+# Location transparency
+•	Warum sich darauf beschränken nur Threads zu trennen?
+o	Systeme auch trennen
+o	Dies eröffnet neue Blickwinkel für Performance der Systeme
+What is location transparency?:
+•	Source-Code zum senden einer Nachricht sieht gleich aus, ohne Rücksicht darauf ob der Empfänger es verarbeiten kann.
+•	Die Knoten können beschränkungslos sich Nachrichten schicken da Diese über die gleiche Art verschickt werden. Lediglich der Weg und Inhalt ist eigen. 
+The fallacy of transparent remoting:
+•	Schon lange ist das Ziel von Computer Netzen, die Nachrichten so anzulegen dass sie sowohl lokal als auch remote(also aus der ferne) gleichermaßen verschickt und verarbeitet werden können  Einheitlichkeit
+o	Transparent Remoting
+•	Das Problem ist, dass ein Funktionsaufruf lokal nur zu exception oder Resultat führen kann, jedoch über ein Netzwerk deutlich mehr schief gehen kann.
+o	Nicht richtig aufgerufen
+o	Verloren gegangen
+o	Oder fehlerhaft versendet
+•	Regelfalllösung: Timeout Exception erhöhen
+•	Performanceproblem ist: Der Aufruf muss erst versendet werden und dann auf die Antwort gewartet werden
+•	Performanceproblem: Dateigröße die übers Netz gesendet werden kann ist kleiner als die Lokale
+
+
+Explicit message passing to the rescue:
+•	Location Transparency’s Ziel ist es den Lokalen und Globalen Nachrichtenaustausch zu vereinheitlichen und zu abstrahieren
+•	Mit location transparency ist jede Nachricht potentiell eine übers Netz geschickte
+o	Aber da man auf eine Antwort nicht wartet ist hier alles erledigt
+•	Mit transparent remoting hofft man bei jedem Aufruf auf eine erfolgreiche Antwort
+•	Mit location transparency kann man die software überall laufen lassen ohne probleme mit der verbindung zu haben zu den anderen teilservices
+•	
+Optimization of local message passing:
+•	Um Verzögerungen zu verringern kann man den Nachrichtenaustausch hier auch über Referenzen vollziehen
+•	Falls Lokal implementiert, ist es meist sinnvoller sich and den oben genannten Punkt zu orientieren und nicht mit Nachrichtenaustausch zu arbeiten – da man hier die sende und empfangszeit sparen würde
+Message loss:
+•	Nachrichten die über Netzwerke versendet werden, können über viel mehr Wege verloren gehen
+•	Falls nicht alle Antworten einer Anfrage wieder ankommen  Überlegen was getan werden soll
+o	Wiederstand des Systems gesteigert
+Horizontal scalability:
+•	Mehr Server einzurichten die das selbe tun kann die  Performance erhöhen
+•	Da Location Transparency  Unabhängig vom Standort
+Location transparency makes testing simpler:
+•	Da man mehrere Server hat die das selbe tun kann man sich einen rauspicken und tests durchführen ohne das system vom netz zu nehmen
+Dynamic composition:
+•	Parallelisierung von Abfragen durch Location Transparency
+•	Und Fallbacks durch zusätzliche Horizontal Scalability
 
 # 6 Divide and conquer
 ## Hierarchical problem decomposition
