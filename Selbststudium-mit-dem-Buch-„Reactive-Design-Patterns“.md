@@ -189,7 +189,9 @@ Die Flow Control (Flusskontrolle) gibt dem Empfänger von Daten die Möglichkeit
     * Der Empfänger muss Informationen darüber haben, welche Requests er bereits bearbeitet hat
 
 ## 4.7 EVENTS AS MESSAGES
-…
+* Eine Nachricht die versendet wird und ankommt kann mal als Event sehen.
+* Da sie weitergeleitet werden können, spricht man auch von einem Event-driven System - da die Events die einzelnen Komponenten verbinden.
+* Da viele PC-Komponenten sowieso schon mit Messages/Events arbeiten ist es so gesehen die 'natürlichste' Form der Kommunikation unabhängiger Komponenten.
 
 ## 4.8 SYNCHRONOUS MESSAGE PASSING
 Solange keine asynchrone Kommunikation erforderlich ist, ist die asynchrone Übergabe von Nachrichten an entkoppelte Systeme unnötig und führt zu einem größeren Aufwand, als durch eine synchrone Weiterleitung erfolgen würde.
