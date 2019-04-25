@@ -1,13 +1,12 @@
 # Arbeitsmatrix
 ***
-| Datum      | Tätigkeit                                  | Bearbeiter                          | Anteil         |
-| ---------- | ------------------------------------------ |-------------------------------------| --------------:|
-| 04.04.2019 | Domainmodell                               | Emre Inci, Moritz Dahlke, Joel Mai  | 30%            |
-| 04.04.2019 | Problemanalyse                             | Moritz Dahlke, Emre Inci            | 100%           |
-| 04.04.2019 | Strategisch und taktische Zielfindung      | Joel Mai                            | 100%           |
-| 04.04.2019 | Proof of Concepts                          | Emre Inci, Moritz Dahlke, Joel Mai  | 80%            |
-| 11.04.2019 | Domainmodell                               | Moritz Dahlke, Joel Mai             | 70%            |
-| 11.04.2019 | Send and Recieve Script test               | Emre Inci, Moritz Dahlke, Joel Mai  | 100%           |
-| 11.04.2019 | Lernportfolio                              | Emre Inci, Moritz Dahlke, Joel Mai  | 100%           |
-| 25.04.2019 | API-Einbindungen                           | Moritz Dahlke                       | 100%           |
-| 25.04.2019 | Erweiterung der Modules                    | Emre Inci, Joel Mai                 | 100%           |
+| Datum:     | Was wurde gemacht:                    | Joel Mai | Moritz Dahlke | Emre Inci | 
+| ---------- | ------------------------------------- | -------- | ------------- | --------: |
+| 04.04.2019 | Domainmodell                          | X        | X             | X         |
+| 04.04.2019 | Problemanalyse                        | X        | X             | X         |
+| 04.04.2019 | Strategisch und taktische Zielfindung | X        | -             | -         |
+| 04.04.2019 | Proof of Concepts                     | X        | X             | X         |
+| 11.04.2019 | Send and Recieve Script-test          | X        | X             | X         |
+| 11.04.2019 | Lernportfolio                         | X        | X             | X         |
+| 25.04.2019 | API Einbindung                        | -        | X             | -         |
+| 25.04.2019 | Erweiterung der Modules               | X        | -             | X         |
