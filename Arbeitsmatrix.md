@@ -8,5 +8,6 @@
 | 04.04.2019 | Proof of Concepts                     | X        | X             | X         |
 | 11.04.2019 | Send and Recieve Script-test          | X        | X             | X         |
 | 11.04.2019 | Lernportfolio                         | X        | X             | X         |
+| 11.04.2019 | GitHub Einrichtung                    | X        | -             | -         |
 | 25.04.2019 | API Einbindung                        | -        | X             | -         |
 | 25.04.2019 | Erweiterung der Modules               | X        | -             | X         |
