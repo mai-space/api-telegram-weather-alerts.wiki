@@ -1,5 +1,6 @@
-#1 SCHEMA.ORG: EVOLUTION OF STRUCTURED DATA ON THE WEB
+# SCHEMA.ORG: EVOLUTION OF STRUCTURED DATA ON THE WEB
 _[Link zum Artikel](https://queue.acm.org/detail.cfm?id=2857276)_
+***
 ## STANDARDS
 * MCF (Meta Content Framework) führte Ideen von „Wissens“ Präsentationen ein -> beschriftete Graphen.
 * Zwischen 1997 und 2004 wurden verschiedene Standards für die Syntax und Datenmodelle entwickelt (RDF, RDFS, and OWL)
