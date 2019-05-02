@@ -7,3 +7,4 @@
 * [Lernportfolio's](https://github.com/Inf166/WD_SS19_Frameworks/tree/master/Workshopmaterial/Lernportfolios)
 * [Domainmodell](https://github.com/Inf166/WD_SS19_Frameworks/tree/master/Workshopmaterial/Domaindiagramm)
 * [Reactive-Design-Patterns Zusammenfassung](https://github.com/Inf166/WD_SS19_Frameworks/wiki/Selbststudium-mit-dem-Buch-%E2%80%9EReactive-Design-Patterns%E2%80%9C)
+* [Schema.org] (https://github.com/Inf166/WD_SS19_Frameworks/wiki/Schema.org)
