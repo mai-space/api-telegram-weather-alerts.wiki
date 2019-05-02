@@ -35,4 +35,6 @@
     * [ ] Gruppenerstellung
     * [ ] Datenspeicherung
 * 02/05/2019 Workshop
+    * [x] Feedback
+    * [x] Architekturmodell
 * 09/05/2019 Meilenstein 2
