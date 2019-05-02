@@ -10,7 +10,7 @@
 | 11.04.2019 | Lernportfolio                         | 100%     | 100%          | 100%      |
 | 11.04.2019 | GitHub Einrichtung                    | 99%      | 1%            | -         |
 | 25.04.2019 | API Einbindung                        | -        | 100%          | -         |
-| 25.04.2019 | Erweiterung der Modules               | 100%     | -             | 100%      |
+| 25.04.2019 | Erweiterung der Modules               | 50%      | -             | 50%       |
 | 25.04.2019 | Zusammenfassung des Buches            | 40%      | 30%           | 30%       |
 | 02.05.2019 | Architekturmodell                     | 90%      | 10%           | -         |
 | 02.05.2019 | Schema.org Artikel (grob)             | -        | -             | 100%      |
