@@ -38,3 +38,5 @@
     * [x] Feedback
     * [x] Architekturmodell
 * 09/05/2019 Meilenstein 2
+    * [ ] Prototyp v2
+    * [ ] Lernportfolios
