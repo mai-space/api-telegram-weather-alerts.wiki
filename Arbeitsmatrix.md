@@ -14,5 +14,5 @@
 | 25.04.2019 | Zusammenfassung des Buches            | 40%      | 30%           | 30%       |
 | 02.05.2019 | Architekturmodell                     | 90%      | 10%           | -         |
 | 02.05.2019 | Schema.org Artikel (grob)             | -        | -             | 100%      |
-| 02.05.2019 | Clean-Up                              | 0        | 100%          | -         |
+| 02.05.2019 | Clean-Up                              | -        | 100%          | -         |
 | 02.05.2019 | Erweiterung der Modules               | -        | 100%          | -         |
