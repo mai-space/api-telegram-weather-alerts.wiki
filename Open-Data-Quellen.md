@@ -1,3 +1,7 @@
+[Schema.org Artikel](https://queue.acm.org/detail.cfm?id=2857276)
+
+***
+
 * [opengovpartnership](https://opengovpartnership.de/)
 * [okfn](https://okfn.org/)
 * [datenjournalist](https://www.datenjournalist.de/)
