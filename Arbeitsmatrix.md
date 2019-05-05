@@ -16,3 +16,5 @@
 | 02.05.2019 | Schema.org Artikel (grob)             | -        | -             | 100%      |
 | 02.05.2019 | Clean-Up                              | -        | 100%          | -         |
 | 02.05.2019 | Erweiterung der Modules               | -        | 100%          | -         |
+| 05.05.2019 | Neues Architektur-/ Domainmodell      | 50%      | -             | 50%       |
+| 05.05.2019 | Beschreibung des Architekturmodells   | 50%      | -             | 50%       |
