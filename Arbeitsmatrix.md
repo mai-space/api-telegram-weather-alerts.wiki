@@ -18,5 +18,6 @@
 | 02.05.2019 | Erweiterung der Modules               | -        | 100%          | -         |
 | 05.05.2019 | Neues Architektur-/ Domainmodell      | 50%      | -             | 50%       |
 | 05.05.2019 | Beschreibung des Architekturmodells   | 50%      | -             | 50%       |
+| 05.05.2019 | Nina und Paul wollen Spaß             | 100%     | 100%          | 100%       |
 
 Nina und Paul wollen neben dem Spaß an dieser Arbeit durch dieses Projekt auch ein "Vorzeigeprojekt" für spätere Bewerbungen erreichen.
