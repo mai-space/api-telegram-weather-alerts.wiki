@@ -6,7 +6,7 @@
 * [Open Data Quellen](https://github.com/Inf166/WD_SS19_Frameworks/wiki/Open-Data-Quellen)
 * [Link zum Ilias](https://ilias.th-koeln.de/goto.php?target=wiki_1245621_FDW_Startseite)
 # Modelle
-* [Domaindiagramm](https://github.com/Inf166/WD_SS19_Frameworks/tree/master/Workshopmaterial/Dom%C3%A4nenmodell)
+* [Domänenmodell](https://github.com/Inf166/WD_SS19_Frameworks/tree/master/Workshopmaterial/Dom%C3%A4nenmodell)
 * [Architekturmodell](https://github.com/Inf166/WD_SS19_Frameworks/tree/master/Workshopmaterial/Architekturmodell)
 # Lernportfolio's
 * [Emre Inci](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Lernportfolios/Lernportfolio-%20Emre%20Inci.docx)
