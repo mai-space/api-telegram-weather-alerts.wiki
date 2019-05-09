@@ -1,4 +1,4 @@
-# 1 Why Reactive?
+# Part 1: Why Reactive?
 * Responsive = Reaktion auf den User
 * Resilient = Reaktion auf Versagen des Systems und das überkommen und aktiv bleiben dessens
 * Elastic = Flexibel und Funktionstüchtig bei der Menge des Workloads
@@ -53,7 +53,7 @@
   * Nutzer benachrichtigen, dass
     * Später erneut versuchen
     * Oder über die Verzögerung
-# 2 A walk-through of the Reactive Manifesto
+# Part 2: A walk-through of the Reactive Manifesto
 ## Reacting to Users:
 * Nicht nur einzelne Komponenten betrachten sondern auch das Innere dieser
 * Zusätzlich das Ziel haben sie so responsive wie nötig zu halten
@@ -137,7 +137,7 @@
   * Incidential Complexity = Ausgelöst durch die Lösung
   * Message oriented Development führt genauso zu einem konsistenten Service wie die Synchronen Entwicklungen und weil sie deutlich leichter sind zu implementieren werden sie immer öfter benutzt 
 
-# 4 Message Passing
+# Part 4: Message Passing
 ## 4.1 MESSAGES
 * Immutability (Unveränderlichkeit) hat oberste Priorität
 * Messages werden in Form von Message Queues versendet, um bearbeitet werden zu können
@@ -196,7 +196,7 @@ Die Flow Control (Flusskontrolle) gibt dem Empfänger von Daten die Möglichkeit
 ## 4.8 SYNCHRONOUS MESSAGE PASSING
 Solange keine asynchrone Kommunikation erforderlich ist, ist die asynchrone Übergabe von Nachrichten an entkoppelte Systeme unnötig und führt zu einem größeren Aufwand, als durch eine synchrone Weiterleitung erfolgen würde.
 
-# 5 Location transparency
+# Part 5: Location transparency
 * Warum sich darauf beschränken nur Threads zu trennen?
   * Systeme auch trennen
   * Dies eröffnet neue Blickwinkel für Performance der Systeme
@@ -238,7 +238,7 @@ Solange keine asynchrone Kommunikation erforderlich ist, ist die asynchrone Übe
 * Parallelisierung von Abfragen durch Location Transparency
 * Und Fallbacks durch zusätzliche Horizontal Scalability
 
-# DIVIDE AND CONQUER:
+# Part 6: DIVIDE AND CONQUER
 
 ## HIERARCHICAL PROBLEM DECOMPOSITION
 *  Bei dieser Applikation werden Probleme in kleinere aufgeteilt.
