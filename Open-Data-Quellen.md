@@ -1,3 +1,14 @@
+## Was ist Open Data ?
+
+Offene Daten sind Daten, welche von jedem benutzbar, teilbar und weiterverwendbar sind. Nur der Urheber kann das Einschränken.
+* Benutzbarkeit/Verfügbarkeit: Die Daten müssen immer Vollständig sein. Anfallende Kosten müssen sich auf ein Minimum beschränken, daher ist ein Download aus dem Internet am idealsten. 
+
+* Weiterverwendbarkeit: die Daten müssen unter Bedingungen zur Verfügung gestellt werden, die eine Wiederverwendung und Weitergabe ermöglichen, inklusive einer Verwendung der Daten zusammen mit Datensätzen aus anderen Quellen.
+
+* Universelle Beteiligung: Jeder muß in der Lage sein, die Daten zu nutzen, zu verarbeiten und weiterzuverteilen.
+
+***
+
 [Schema.org Artikel](https://queue.acm.org/detail.cfm?id=2857276)
 
 ***
