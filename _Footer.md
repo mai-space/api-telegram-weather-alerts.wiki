@@ -1,1 +1,1 @@
-![COOLER FOOTER](http://minimise.org/student14/Dylansserver/Minecraft%20Website/Images/footer.jpg)
+![COOLER FOOTER](https://cdn.wallpapersafari.com/98/47/w3lKTD.png)
