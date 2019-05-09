@@ -5,6 +5,6 @@
 ![Bild 3](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Dom%C3%A4nenmodell/Dom%C3%A4nenmodell%20v3.jpg)
 * Die einzige Änderung ist die Additon von Niederschlag und Temperatur.
 ![Bild 4](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Dom%C3%A4nenmodell/Dom%C3%A4nenmodell%20v4.jpg)
-* Es wurde eine weitere Szenarioanalyse betrieben und das Domänenmodell komplett umstruckturiert. Herraus sticht das der Nutzer/ Mensch nicht mehr vorhhanden ist und der Fokus Gruppenbasierter richtung ist. Jeder Punkt wurde im Detail bearbeitet und erweitert.
+* Es wurde eine weitere Szenarioanalyse betrieben und das Domänenmodell komplett umstruckturiert. Herraus sticht das der Nutzer/ Mensch nicht mehr vorhhanden ist und der Fokus Gruppenbasierter Richtung ist. Jeder Punkt wurde im Detail bearbeitet und erweitert.
 ![Bild 5](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Dom%C3%A4nenmodell/Dom%C3%A4nenmodell%20v5.png)
 * Die Legende wurde hinzugefügt.
