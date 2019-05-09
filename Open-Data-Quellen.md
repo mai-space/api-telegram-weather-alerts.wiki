@@ -7,6 +7,8 @@ Offene Daten sind Daten, welche von jedem benutzbar, teilbar und weiterverwendba
 
 * Universelle Beteiligung: Jeder muß in der Lage sein, die Daten zu nutzen, zu verarbeiten und weiterzuverteilen.
 
+* Open Government macht mir ein bisschen Angst weil es vom Staat ja übersehen wird...
+
 ***
 
 [Schema.org Artikel](https://queue.acm.org/detail.cfm?id=2857276)
