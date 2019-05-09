@@ -1,5 +1,3 @@
-# Arbeitsmatrix
-***
 | Datum:     | Vorgang:                              | Joel Mai | Moritz Dahlke | Emre Inci | 
 | ---------- | ------------------------------------- | -------- | ------------- | --------: |
 | 04.04.2019 | Domänenmodell                         | 60%      | 20%           | 20%       |
