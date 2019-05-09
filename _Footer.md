@@ -1,0 +1,1 @@
+![COOLER FOOTER](http://minimise.org/student14/Dylansserver/Minecraft%20Website/Images/footer.jpg)
