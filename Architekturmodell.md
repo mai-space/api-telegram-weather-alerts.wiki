@@ -2,4 +2,4 @@
 ![Bild 2](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Architekturmodell/Architekturmodell_v2.jpg)
 ![Bild 3](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Architekturmodell/Architekturmodell_v2_alternative.jpg)
 ![Bild 4](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Architekturmodell/Architekturmodell_v3.jpg)
-![Bild 5](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Architekturmodell/Architekturmodell_v3.png)
+![Bild 5](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Architekturmodell/Architekturmodell_v4.jpg)
