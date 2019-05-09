@@ -12,8 +12,10 @@ Die einzige Änderung ist die Ergänzung von Niederschlag und Temperatur.
 
 ![Bild 4](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Dom%C3%A4nenmodell/Dom%C3%A4nenmodell%20v4.jpg)
 
-Nach einer weiteren Szenarioanalyse wurde das Domänenmodell nochmals komplett umstrukturiert. Es sollte wesentlich detaillierter werden und den Mensch außen vor lassen, da der Fokus auf der Gruppe liegen sollte.
+Nach einer weiteren Szenarioanalyse wurde das Domänenmodell nochmals komplett umstrukturiert. Es sollte wesentlich detaillierter werden und den Mensch außen vor lassen, da der Fokus auf der Gruppe liegen sollte. Die Hauptaufteilung besteht aus den Personengruppen, den Benachrichtigungen und dem Reiseziel im Bezug auf den Standort.
+Die Benachrichtungen beinhalten die Einstellungen, eine Prioritäten aufteilung und allgemeine Benachrichtigungen.
+Der Unterpunkt Wetter wurde um ein par Kleinigkeiten erweitert. Was ins Auge sticht ist der besondere Fokus auf den Reisweg ,da hier nur die Behinderungen und Erschwernisse angegangen wurden. 
 
 ![Bild 5](https://github.com/Inf166/WD_SS19_Frameworks/blob/master/Workshopmaterial/Dom%C3%A4nenmodell/Dom%C3%A4nenmodell%20v5.png)
 
-Die Legende wurde hinzugefügt.
+Die Finale Erweiterung wurde aus Überzeugung erstellt und behinhaltet zu einem den Menschen. Desweiteren wurde der Reiseweg angepasst und ausbalanciert. Die Legende wurde ebenfalls hinzugefügt.
